@@ -1,0 +1,15 @@
+// Given values
+F = 50000;          // Applied force (N)
+A = 0.005;          // Cross-sectional area (m^2)
+L = 2;              // Original length (m)
+E = 2.0e11;         // Young's modulus of steel (Pa)
+
+// Calculations
+stress = F / A;                  // Stress (Pa)
+strain = stress / E;             // Strain (no unit)
+elongation = strain * L;         // Elongation (m)
+
+// Display results
+disp("Stress = " + string(stress) + "Pa");
+disp("Strain = " + string(strain));
+disp("Elongation = " + string(stress) + "m:");
